@@ -74,6 +74,105 @@
       "balance": 49474,
       "createdAt": "2023-12-07T04:39:38.383Z",
       "modifiedAt": "2024-03-07T00:07:36.510Z"
+    },
+    {
+      "id": "-SqR-LWTl",
+      "uuid": "3fd5e3cc-7fe3-4d99-92af-e6202d13fc98",
+      "firstName": "PAULO VINICIUS GONCALVES",
+      "lastName": "SILVA",
+      "username": "Admin",
+      "password": "$2a$10$BKcDoGPPhdiBYGWOFogus.tM9Yy1KhNWUl/EVHlSJvD1iMlMGt2Da",
+      "balance": 0,
+      "createdAt": "2025-10-23T00:23:01.769Z",
+      "modifiedAt": "2025-10-23T00:23:01.769Z"
+    },
+    {
+      "id": "8a-KvZSHO",
+      "uuid": "9b7dd526-108c-4598-85e7-42510f0b99ab",
+      "firstName": "Paulo Vinicius",
+      "lastName": "silva",
+      "username": "Pa2506",
+      "password": "$2a$10$g.4rTLpqfIbbjx.dxWZHZOnkMjBjgdEdwIDkpbgSlCwkV.9sXg0Iy",
+      "balance": 0,
+      "createdAt": "2025-10-23T01:21:43.186Z",
+      "modifiedAt": "2025-10-23T01:21:43.187Z"
+    },
+    {
+      "id": "oHzp9Brim",
+      "uuid": "78f0bcb3-d5df-48f6-9bda-bbe56d01d628",
+      "firstName": "Paulo Vinicius",
+      "lastName": "Silva",
+      "username": "Pa2506",
+      "password": "$2a$10$p7DyJ9iDxuxD7pJqhNJMpucrBEg6g/qBgIJPB9p2DYsMFCKgHPaoy",
+      "balance": 0,
+      "createdAt": "2025-10-23T01:23:45.239Z",
+      "modifiedAt": "2025-10-23T01:23:45.239Z"
+    },
+    {
+      "id": "e_Qx_gIRv",
+      "uuid": "21328609-a6e8-4d00-9866-14c536b842b7",
+      "firstName": "Paulo Vinicius",
+      "lastName": "Silva",
+      "username": "Pa2506",
+      "password": "$2a$10$vUVMBpGXsXaS.SD5E3FhK.Ua1wDQMeNQtxbgA2shUOcElSwpqNKSm",
+      "balance": 0,
+      "createdAt": "2025-10-23T01:26:07.211Z",
+      "modifiedAt": "2025-10-23T01:26:07.211Z"
+    },
+    {
+      "id": "BEuPy8IA8",
+      "uuid": "f4a36f3b-909f-475d-9d57-7ec2e4dc657d",
+      "firstName": "Paulo Vinicius",
+      "lastName": "Silva",
+      "username": "Pa2506",
+      "password": "$2a$10$OBs5dDhrFVLSuXTHxqz9PeW.57MdBcGkiKhOZoZ9eXkrxicIgBD46",
+      "balance": 0,
+      "createdAt": "2025-10-23T01:29:48.204Z",
+      "modifiedAt": "2025-10-23T01:29:48.204Z"
+    },
+    {
+      "id": "6tKZ-1pA9",
+      "uuid": "a2b34497-a586-44ad-9304-9a0ff68f77a2",
+      "firstName": "Paulo Vinicius",
+      "lastName": "Silva",
+      "username": "Pa2506",
+      "password": "$2a$10$KFGCFgxEVQKfCoLQ7dGg/ub84N67UtPA9agnIAuSq46jxxA2/mrke",
+      "balance": 0,
+      "createdAt": "2025-10-23T01:32:03.616Z",
+      "modifiedAt": "2025-10-23T01:32:03.616Z"
+    },
+    {
+      "id": "Kofq9r01N",
+      "uuid": "8c70d769-2fff-4c82-aae9-d3b6ae2000d2",
+      "firstName": "Paulo Vinicius",
+      "lastName": "Silva",
+      "username": "Pa2506",
+      "password": "$2a$10$8Vx1f8AtAmeeEupGRAyx8eipc1M4k1asVABbwK/OtqCiq/37TRWKC",
+      "balance": 0,
+      "createdAt": "2025-10-23T01:37:37.449Z",
+      "modifiedAt": "2025-10-23T01:37:37.449Z"
+    },
+    {
+      "id": "jJLKtjihy",
+      "uuid": "322c18c5-ed14-4ca7-8440-5b42d1317333",
+      "firstName": "Paulo Vinicius",
+      "lastName": "Silva",
+      "username": "Pa2506",
+      "password": "$2a$10$NhyX1FgzUf2KLlyV2ZSSqeeJdCWtjJ7D27rG51x30W6Jfkw8SRLsa",
+      "balance": 0,
+      "createdAt": "2025-10-23T01:44:55.388Z",
+      "modifiedAt": "2025-10-23T01:44:55.388Z"
+    },
+    {
+      "id": "u9DXyQAn1",
+      "uuid": "31c4d78c-b318-4a40-ae63-c4c45c13f7d4",
+      "firstName": "Paulo Vinicius",
+      "lastName": "Silva",
+      "username": "Pa2506",
+      "password": "$2a$10$DDyNwrfQcAplQB8NstQ3z.6O6flfissQ/gwEjqKvk/GQA1kkdzlqG",
+      "balance": 0,
+      "createdAt": "2025-10-23T01:47:19.450Z",
+      "modifiedAt": "2025-10-23T01:47:19.450Z"
     }
   ],
   "contacts": [
@@ -253,6 +352,17 @@
       "isDeleted": false,
       "createdAt": "2024-01-26T14:01:01.815Z",
       "modifiedAt": "2024-03-07T08:44:31.174Z"
+    },
+    {
+      "id": "Fo0PH7gBG",
+      "uuid": "f635a02f-cf04-4fc6-980c-d970be0baef3",
+      "userId": "-SqR-LWTl",
+      "bankName": "iBradesco",
+      "accountNumber": "1234567891",
+      "routingNumber": "250625066",
+      "isDeleted": false,
+      "createdAt": "2025-10-23T00:25:04.159Z",
+      "modifiedAt": "2025-10-23T00:25:04.159Z"
     }
   ],
   "transactions": [
