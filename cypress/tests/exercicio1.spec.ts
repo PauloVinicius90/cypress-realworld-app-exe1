@@ -3,8 +3,8 @@ import { only } from "node:test"
 describe('Login com sucesso', () => {
   it('Deve fazer login com um usuário válido', () => {
     cy.visit('http://localhost:3000/signin')
-    cy.get("#username").type("Admin")
-    cy.get("#password").type("1234")
+    cy.get("#username").type("Heath93")
+    cy.get("#password").type("s3cret")
     cy.get("button[type='submit']").click()
 
   })

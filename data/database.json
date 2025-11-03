@@ -11,7 +11,7 @@
       "phoneNumber": "398-225-9900",
       "avatar": "https://avatars.dicebear.com/api/human/uBmeaz5pX.svg",
       "defaultPrivacyLevel": "public",
-      "balance": 150953,
+      "balance": 0,
       "createdAt": "2023-03-09T22:26:40.101Z",
       "modifiedAt": "2024-03-07T10:07:57.580Z"
     },
@@ -26,7 +26,7 @@
       "phoneNumber": "410-786-2112",
       "avatar": "https://avatars.dicebear.com/api/human/GjWovtg2hr.svg",
       "defaultPrivacyLevel": "private",
-      "balance": 93026,
+      "balance": 1093026,
       "createdAt": "2023-04-23T13:52:10.979Z",
       "modifiedAt": "2024-03-07T09:07:46.709Z"
     },
@@ -71,108 +71,9 @@
       "phoneNumber": "990-583-8419",
       "avatar": "https://avatars.dicebear.com/api/human/WHjJ4qR2R2.svg",
       "defaultPrivacyLevel": "public",
-      "balance": 49474,
+      "balance": 160049474,
       "createdAt": "2023-12-07T04:39:38.383Z",
       "modifiedAt": "2024-03-07T00:07:36.510Z"
-    },
-    {
-      "id": "-SqR-LWTl",
-      "uuid": "3fd5e3cc-7fe3-4d99-92af-e6202d13fc98",
-      "firstName": "PAULO VINICIUS GONCALVES",
-      "lastName": "SILVA",
-      "username": "Admin",
-      "password": "$2a$10$BKcDoGPPhdiBYGWOFogus.tM9Yy1KhNWUl/EVHlSJvD1iMlMGt2Da",
-      "balance": 0,
-      "createdAt": "2025-10-23T00:23:01.769Z",
-      "modifiedAt": "2025-10-23T00:23:01.769Z"
-    },
-    {
-      "id": "8a-KvZSHO",
-      "uuid": "9b7dd526-108c-4598-85e7-42510f0b99ab",
-      "firstName": "Paulo Vinicius",
-      "lastName": "silva",
-      "username": "Pa2506",
-      "password": "$2a$10$g.4rTLpqfIbbjx.dxWZHZOnkMjBjgdEdwIDkpbgSlCwkV.9sXg0Iy",
-      "balance": 0,
-      "createdAt": "2025-10-23T01:21:43.186Z",
-      "modifiedAt": "2025-10-23T01:21:43.187Z"
-    },
-    {
-      "id": "oHzp9Brim",
-      "uuid": "78f0bcb3-d5df-48f6-9bda-bbe56d01d628",
-      "firstName": "Paulo Vinicius",
-      "lastName": "Silva",
-      "username": "Pa2506",
-      "password": "$2a$10$p7DyJ9iDxuxD7pJqhNJMpucrBEg6g/qBgIJPB9p2DYsMFCKgHPaoy",
-      "balance": 0,
-      "createdAt": "2025-10-23T01:23:45.239Z",
-      "modifiedAt": "2025-10-23T01:23:45.239Z"
-    },
-    {
-      "id": "e_Qx_gIRv",
-      "uuid": "21328609-a6e8-4d00-9866-14c536b842b7",
-      "firstName": "Paulo Vinicius",
-      "lastName": "Silva",
-      "username": "Pa2506",
-      "password": "$2a$10$vUVMBpGXsXaS.SD5E3FhK.Ua1wDQMeNQtxbgA2shUOcElSwpqNKSm",
-      "balance": 0,
-      "createdAt": "2025-10-23T01:26:07.211Z",
-      "modifiedAt": "2025-10-23T01:26:07.211Z"
-    },
-    {
-      "id": "BEuPy8IA8",
-      "uuid": "f4a36f3b-909f-475d-9d57-7ec2e4dc657d",
-      "firstName": "Paulo Vinicius",
-      "lastName": "Silva",
-      "username": "Pa2506",
-      "password": "$2a$10$OBs5dDhrFVLSuXTHxqz9PeW.57MdBcGkiKhOZoZ9eXkrxicIgBD46",
-      "balance": 0,
-      "createdAt": "2025-10-23T01:29:48.204Z",
-      "modifiedAt": "2025-10-23T01:29:48.204Z"
-    },
-    {
-      "id": "6tKZ-1pA9",
-      "uuid": "a2b34497-a586-44ad-9304-9a0ff68f77a2",
-      "firstName": "Paulo Vinicius",
-      "lastName": "Silva",
-      "username": "Pa2506",
-      "password": "$2a$10$KFGCFgxEVQKfCoLQ7dGg/ub84N67UtPA9agnIAuSq46jxxA2/mrke",
-      "balance": 0,
-      "createdAt": "2025-10-23T01:32:03.616Z",
-      "modifiedAt": "2025-10-23T01:32:03.616Z"
-    },
-    {
-      "id": "Kofq9r01N",
-      "uuid": "8c70d769-2fff-4c82-aae9-d3b6ae2000d2",
-      "firstName": "Paulo Vinicius",
-      "lastName": "Silva",
-      "username": "Pa2506",
-      "password": "$2a$10$8Vx1f8AtAmeeEupGRAyx8eipc1M4k1asVABbwK/OtqCiq/37TRWKC",
-      "balance": 0,
-      "createdAt": "2025-10-23T01:37:37.449Z",
-      "modifiedAt": "2025-10-23T01:37:37.449Z"
-    },
-    {
-      "id": "jJLKtjihy",
-      "uuid": "322c18c5-ed14-4ca7-8440-5b42d1317333",
-      "firstName": "Paulo Vinicius",
-      "lastName": "Silva",
-      "username": "Pa2506",
-      "password": "$2a$10$NhyX1FgzUf2KLlyV2ZSSqeeJdCWtjJ7D27rG51x30W6Jfkw8SRLsa",
-      "balance": 0,
-      "createdAt": "2025-10-23T01:44:55.388Z",
-      "modifiedAt": "2025-10-23T01:44:55.388Z"
-    },
-    {
-      "id": "u9DXyQAn1",
-      "uuid": "31c4d78c-b318-4a40-ae63-c4c45c13f7d4",
-      "firstName": "Paulo Vinicius",
-      "lastName": "Silva",
-      "username": "Pa2506",
-      "password": "$2a$10$DDyNwrfQcAplQB8NstQ3z.6O6flfissQ/gwEjqKvk/GQA1kkdzlqG",
-      "balance": 0,
-      "createdAt": "2025-10-23T01:47:19.450Z",
-      "modifiedAt": "2025-10-23T01:47:19.450Z"
     }
   ],
   "contacts": [
@@ -352,17 +253,6 @@
       "isDeleted": false,
       "createdAt": "2024-01-26T14:01:01.815Z",
       "modifiedAt": "2024-03-07T08:44:31.174Z"
-    },
-    {
-      "id": "Fo0PH7gBG",
-      "uuid": "f635a02f-cf04-4fc6-980c-d970be0baef3",
-      "userId": "-SqR-LWTl",
-      "bankName": "iBradesco",
-      "accountNumber": "1234567891",
-      "routingNumber": "250625066",
-      "isDeleted": false,
-      "createdAt": "2025-10-23T00:25:04.159Z",
-      "modifiedAt": "2025-10-23T00:25:04.159Z"
     }
   ],
   "transactions": [
@@ -9965,6 +9855,30 @@
       "requestResolvedAt": "",
       "createdAt": "2023-11-10T07:15:28.127Z",
       "modifiedAt": "2024-03-07T21:58:09.668Z"
+    },
+    {
+      "id": "lMdhFFCVI",
+      "uuid": "1eed6b4e-af58-4db7-8856-99c0fd5d42e1",
+      "amount": 160000000,
+      "description": "emprestimo",
+      "receiverId": "WHjJ4qR2R2",
+      "senderId": "uBmeaz5pX",
+      "privacyLevel": "public",
+      "status": "complete",
+      "createdAt": "2025-10-29T01:14:07.521Z",
+      "modifiedAt": "2025-10-29T01:14:07.521Z"
+    },
+    {
+      "id": "nfOxO9BJs",
+      "uuid": "1467df4b-61ef-4215-9734-e8308d60ab7c",
+      "amount": 1000000,
+      "description": "empréstimo",
+      "receiverId": "GjWovtg2hr",
+      "senderId": "uBmeaz5pX",
+      "privacyLevel": "public",
+      "status": "complete",
+      "createdAt": "2025-10-29T02:12:42.860Z",
+      "modifiedAt": "2025-10-29T02:12:42.860Z"
     }
   ],
   "likes": [
@@ -10541,6 +10455,26 @@
       "isRead": false,
       "createdAt": "2024-02-01T18:53:45.699Z",
       "modifiedAt": "2024-03-07T17:13:52.110Z"
+    },
+    {
+      "id": "LLxwF_SeKm",
+      "uuid": "31d3a483-e22e-4586-bc59-09f315603571",
+      "userId": "WHjJ4qR2R2",
+      "transactionId": "lMdhFFCVI",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2025-10-29T01:14:08.040Z",
+      "modifiedAt": "2025-10-29T01:14:08.040Z"
+    },
+    {
+      "id": "VgOa2ZOr2",
+      "uuid": "750a0981-0183-4795-a969-cd5d1f9bd178",
+      "userId": "GjWovtg2hr",
+      "transactionId": "nfOxO9BJs",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2025-10-29T02:12:44.990Z",
+      "modifiedAt": "2025-10-29T02:12:44.990Z"
     }
   ],
   "banktransfers": [
@@ -11093,6 +11027,26 @@
       "transactionId": "gaggAe7wNoiC",
       "createdAt": "2023-03-24T22:18:19.407Z",
       "modifiedAt": "2024-03-07T13:32:42.472Z"
+    },
+    {
+      "id": "a9fZRnZEw-",
+      "uuid": "84b46248-b181-45c3-b0f9-c99f2090aec7",
+      "userId": "uBmeaz5pX",
+      "amount": 159849047,
+      "transactionId": "lMdhFFCVI",
+      "type": "withdrawal",
+      "createdAt": "2025-10-29T01:14:07.569Z",
+      "modifiedAt": "2025-10-29T01:14:07.569Z"
+    },
+    {
+      "id": "Dmw7h4skAr",
+      "uuid": "dea79395-2073-4007-bd4c-95da0a372b68",
+      "userId": "uBmeaz5pX",
+      "amount": 1000000,
+      "transactionId": "nfOxO9BJs",
+      "type": "withdrawal",
+      "createdAt": "2025-10-29T02:12:43.060Z",
+      "modifiedAt": "2025-10-29T02:12:43.060Z"
     }
   ]
 }
